@@ -3032,7 +3032,7 @@
     ],
     "address": {
       "building": null,
-      "street_number": "Ground Floor",
+      "street_number": "Ground Floor, 321-325 Burwood Road",
       "street_name": "321-325 Burwood Road",
       "city": "Belmore",
       "region": null,
@@ -3043,8 +3043,8 @@
     "phone": "+61297894455",
     "fax": "+61297874377",
     "email": "belmore@chemistwarehouse.com.au",
-    "latitude": -33.9156858,
-    "longitude": 151.0874331,
+    "latitude": -33.915685,
+    "longitude": 151.087433,
     "opening_hours": {
       "monday": {
         "from": "08:00",
@@ -3148,9 +3148,9 @@
     ],
     "address": {
       "building": null,
-      "street_number": "Shop 9A Shellharbour Retail Park Lake Entrance Road",
+      "street_number": "Shop T09B Stockland Shellharbour - Retail Park 10 Range Road",
       "street_name": null,
-      "city": "Shellharbour",
+      "city": "Shellharbour City Centre",
       "region": null,
       "state": "New South Wales",
       "postal_code": "2529",
@@ -3159,8 +3159,8 @@
     "phone": "+61242976333",
     "fax": "+61242976633",
     "email": "shellharbour@chemistwarehouse.com.au",
-    "latitude": -34.5642,
-    "longitude": 150.839,
+    "latitude": -34.566104,
+    "longitude": 150.829179,
     "opening_hours": {
       "monday": {
         "from": "07:30",
@@ -28381,11 +28381,11 @@
         "to": "20:00"
       },
       "saturday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "18:00"
       }
     }
@@ -28420,23 +28420,23 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "friday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "saturday": {
         "from": "08:30",
@@ -31138,31 +31138,31 @@
     "longitude": 145.0083271,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "tuesday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "thursday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "friday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "saturday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "19:00"
       },
       "sunday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "19:00"
       }
     }
