@@ -9254,24 +9254,24 @@
     "longitude": 115.7496595,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "wednesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "thursday": {
-        "from": "06:30",
+        "from": "08:00",
         "to": "21:00"
       },
       "friday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "saturday": {
         "from": "09:00",
@@ -10585,31 +10585,31 @@
     "longitude": 115.93,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "wednesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "thursday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "friday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "saturday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "17:30"
       },
       "sunday": {
-        "from": "10:00",
+        "from": "09:30",
         "to": "17:00"
       }
     }
@@ -13957,8 +13957,8 @@
         "to": "20:00"
       },
       "saturday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "sunday": {
         "from": "09:00",
@@ -31789,8 +31789,8 @@
         "to": "19:00"
       },
       "saturday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "sunday": {
         "from": "09:00",
@@ -32735,7 +32735,7 @@
       "building": null,
       "street_number": "Shop MM001, Mt Ommaney Centre",
       "street_name": "171 Dandenong Road",
-      "city": "Mt Ommaney",
+      "city": "Mount Ommaney",
       "region": null,
       "state": "Queensland",
       "postal_code": "4074",
@@ -32749,31 +32749,31 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "17:30"
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "17:30"
+        "to": "20:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "17:30"
+        "to": "20:00"
       },
       "thursday": {
         "from": "08:00",
-        "to": "17:30"
+        "to": "21:00"
       },
       "friday": {
         "from": "08:00",
-        "to": "17:30"
+        "to": "20:00"
       },
       "saturday": {
-        "from": "08:30",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "16:00"
+        "from": "09:00",
+        "to": "17:00"
       }
     }
   },
@@ -32940,60 +32940,6 @@
       "sunday": {
         "from": "09:00",
         "to": "20:00"
-      }
-    }
-  },
-  {
-    "key": "cwr-cw-au-store-900001",
-    "store_id": 900001,
-    "name": "Test Deployment Store 06/04/2025",
-    "type": "store",
-    "capabilities": [
-      "cw-au"
-    ],
-    "address": {
-      "building": null,
-      "street_number": "Test",
-      "street_name": "Test",
-      "city": "Test",
-      "region": null,
-      "state": "Victoria",
-      "postal_code": "Test",
-      "country": "AU"
-    },
-    "phone": "+6120033698541",
-    "fax": "+6120033698541",
-    "email": "test123@gmail.com",
-    "latitude": -37.819101,
-    "longitude": 145.122099,
-    "opening_hours": {
-      "monday": {
-        "from": "00:00",
-        "to": "00:00"
-      },
-      "tuesday": {
-        "from": "07:00",
-        "to": "18:00"
-      },
-      "wednesday": {
-        "from": "10:00",
-        "to": "18:00"
-      },
-      "thursday": {
-        "from": "10:00",
-        "to": "18:00"
-      },
-      "friday": {
-        "from": "10:00",
-        "to": "18:00"
-      },
-      "saturday": {
-        "from": "10:00",
-        "to": "19:00"
-      },
-      "sunday": {
-        "from": "10:00",
-        "to": "19:00"
       }
     }
   }
