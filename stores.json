@@ -17001,27 +17001,27 @@
     "longitude": 115.894,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "tuesday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "thursday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "friday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "saturday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "18:00"
       },
       "sunday": {
@@ -26905,34 +26905,34 @@
       "country": "AU"
     },
     "phone": "+61861475434",
-    "fax": "+61 893882481",
+    "fax": "+61893882481",
     "email": "subiaco@chemistwarehouse.com.au",
     "latitude": -31.9481,
     "longitude": 115.824,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "tuesday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "thursday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "friday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "saturday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "17:30"
       },
       "sunday": {
         "from": "09:00",
