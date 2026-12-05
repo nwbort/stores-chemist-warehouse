@@ -25447,7 +25447,7 @@
     ],
     "address": {
       "building": null,
-      "street_number": "Ground Floor 113 115 Kingsway Glen Waverley VIC 3150",
+      "street_number": "Ground Floor, 113  - 115 KINGSWAY",
       "street_name": null,
       "city": "Glen Waverley",
       "region": null,
@@ -25458,8 +25458,8 @@
     "phone": "+61385271796",
     "fax": "+61385120420",
     "email": "glenwaverley.kingsway@chemistwarehouse.com.au",
-    "latitude": -37.8805,
-    "longitude": 145.164,
+    "latitude": -37.881717,
+    "longitude": 145.163171,
     "opening_hours": {
       "monday": {
         "from": "09:00",
