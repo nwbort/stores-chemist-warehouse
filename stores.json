@@ -19466,10 +19466,8 @@
     "name": "Chemist Warehouse Windsor Home Zone Centre",
     "type": "store",
     "capabilities": [
-      "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -30798,15 +30796,15 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:00",
@@ -30814,7 +30812,7 @@
       },
       "friday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "19:00"
       },
       "saturday": {
         "from": "08:00",
