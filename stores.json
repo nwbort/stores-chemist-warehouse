@@ -5932,7 +5932,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -9407,7 +9406,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -13742,7 +13740,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -16288,8 +16285,10 @@
     "name": "Chemist Warehouse Brighton",
     "type": "store",
     "capabilities": [
+      "click-and-collect",
       "cw-au",
-      "doordash-marketplace"
+      "doordash-marketplace",
+      "fast-delivery"
     ],
     "address": {
       "building": null,
@@ -20228,8 +20227,8 @@
     ],
     "address": {
       "building": null,
-      "street_number": "Shop 10 11 12 and part 13 in Eltham Village SC",
-      "street_name": null,
+      "street_number": "Shop 10, Eltham Village Shopping Centre",
+      "street_name": "906 Main Road",
       "city": "Eltham",
       "region": null,
       "state": "Victoria",
@@ -20239,8 +20238,8 @@
     "phone": "+61394396085",
     "fax": "+61394390811",
     "email": "elthamvillage@chemistwarehouse.com.au",
-    "latitude": -37.7145,
-    "longitude": 145.1489,
+    "latitude": -37.714897,
+    "longitude": 145.148676,
     "opening_hours": {
       "monday": {
         "from": "08:00",
