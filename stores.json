@@ -456,11 +456,11 @@
       },
       "saturday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "sunday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "21:00"
       }
     }
   },
@@ -5932,6 +5932,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
+      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -9277,7 +9278,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "11:00",
+        "from": "09:00",
         "to": "17:00"
       }
     }
@@ -9406,6 +9407,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
+      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -11025,7 +11027,8 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery"
+      "fast-delivery",
+      "omni-store"
     ],
     "address": {
       "building": null,
@@ -13740,6 +13743,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
+      "doordash-marketplace",
       "fast-delivery",
       "omni-store"
     ],
@@ -20533,15 +20537,15 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -20553,11 +20557,11 @@
       },
       "saturday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "19:00"
+        "from": "09:00",
+        "to": "21:00"
       }
     }
   },
@@ -25809,31 +25813,31 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "thursday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "friday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "saturday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "sunday": {
         "from": "09:00",
-        "to": "21:00"
+        "to": "22:00"
       }
     }
   },
@@ -26506,32 +26510,32 @@
     "longitude": 115.8,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "wednesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "thursday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "21:00"
       },
       "friday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "saturday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "09:30",
+        "to": "17:30"
       }
     }
   },
@@ -31598,32 +31602,32 @@
     "longitude": 144.7435,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "tuesday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "thursday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "friday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "saturday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "19:00"
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "19:00"
       }
     }
   },
@@ -31656,31 +31660,31 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "thursday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "friday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "saturday": {
         "from": "09:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "sunday": {
         "from": "09:00",
-        "to": "20:00"
+        "to": "21:00"
       }
     }
   },
@@ -32287,31 +32291,31 @@
     "opening_hours": {
       "monday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "wednesday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "thursday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "friday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "saturday": {
         "from": "08:30",
-        "to": "19:00"
+        "to": "22:00"
       },
       "sunday": {
         "from": "08:30",
-        "to": "19:00"
+        "to": "22:00"
       }
     }
   },
@@ -32803,15 +32807,15 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "18:30"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "18:30"
       },
       "thursday": {
         "from": "08:00",
@@ -32819,15 +32823,15 @@
       },
       "friday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "18:30"
       },
       "saturday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
