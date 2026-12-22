@@ -2404,8 +2404,8 @@
       },
       "friday": null,
       "saturday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "17:00"
       },
       "sunday": {
         "from": "10:00",
@@ -10731,7 +10731,7 @@
       },
       "thursday": {
         "from": "07:00",
-        "to": "21:00"
+        "to": "22:30"
       },
       "friday": {
         "from": "08:00",
@@ -10739,11 +10739,11 @@
       },
       "saturday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "20:00"
       },
       "sunday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "20:00"
       }
     }
   },
@@ -11675,7 +11675,7 @@
       },
       "friday": null,
       "saturday": {
-        "from": "10:30",
+        "from": "08:30",
         "to": "17:00"
       },
       "sunday": {
@@ -12124,7 +12124,7 @@
       },
       "friday": null,
       "saturday": {
-        "from": "09:30",
+        "from": "08:30",
         "to": "17:00"
       },
       "sunday": {
@@ -15146,7 +15146,7 @@
       },
       "friday": null,
       "saturday": {
-        "from": "10:00",
+        "from": "08:30",
         "to": "18:00"
       },
       "sunday": {
@@ -18858,7 +18858,7 @@
       },
       "thursday": {
         "from": "08:30",
-        "to": "20:00"
+        "to": "18:00"
       },
       "friday": null,
       "saturday": {
@@ -19140,7 +19140,7 @@
       },
       "friday": null,
       "saturday": {
-        "from": "10:30",
+        "from": "08:30",
         "to": "17:00"
       },
       "sunday": {
@@ -19232,10 +19232,7 @@
     "latitude": -34.761,
     "longitude": 138.647,
     "opening_hours": {
-      "monday": {
-        "from": "08:30",
-        "to": "19:00"
-      },
+      "monday": null,
       "tuesday": {
         "from": "08:30",
         "to": "19:00"
@@ -19805,12 +19802,12 @@
       },
       "thursday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "friday": null,
       "saturday": {
-        "from": "08:00",
-        "to": "23:00"
+        "from": "09:00",
+        "to": "21:00"
       },
       "sunday": {
         "from": "10:00",
@@ -20489,7 +20486,7 @@
       },
       "sunday": {
         "from": "10:00",
-        "to": "17:00"
+        "to": "18:00"
       }
     }
   },
@@ -27134,7 +27131,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fallback-omni-store",
       "fast-delivery",
       "omni-store"
     ],
@@ -29653,8 +29649,8 @@
     "longitude": 115.7185726,
     "opening_hours": {
       "monday": {
-        "from": "07:00",
-        "to": "21:00"
+        "from": "10:00",
+        "to": "17:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -30274,8 +30270,8 @@
       },
       "friday": null,
       "saturday": {
-        "from": "08:30",
-        "to": "18:00"
+        "from": "09:00",
+        "to": "17:00"
       },
       "sunday": {
         "from": "09:00",
@@ -31367,11 +31363,11 @@
       },
       "tuesday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "23:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "23:00"
       },
       "thursday": {
         "from": "08:00",
