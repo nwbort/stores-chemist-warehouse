@@ -28,7 +28,7 @@
     "longitude": 145.122099,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
+        "from": "08:30",
         "to": "19:00"
       },
       "tuesday": {
@@ -52,8 +52,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "17:30"
+        "from": "10:00",
+        "to": "17:00"
       }
     }
   },
@@ -262,8 +262,8 @@
     "longitude": 145.068805,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -344,7 +344,7 @@
       },
       "sunday": {
         "from": "09:30",
-        "to": "20:00"
+        "to": "17:30"
       }
     }
   },
@@ -377,8 +377,8 @@
     "longitude": 145.0345577,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -435,8 +435,8 @@
     "longitude": 144.9282912,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -460,7 +460,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "21:00"
       }
     }
   },
@@ -550,8 +550,8 @@
     "longitude": 145.0268599,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -724,8 +724,8 @@
     "longitude": 144.922,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -782,8 +782,8 @@
     "longitude": 145.1242618,
     "opening_hours": {
       "monday": {
-        "from": "09:30",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -898,8 +898,8 @@
     "longitude": 144.898,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -956,8 +956,8 @@
     "longitude": 144.98401,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -1015,8 +1015,8 @@
     "longitude": 145.214,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -1132,25 +1132,28 @@
     "longitude": 145.304262,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "22:00"
+        "to": "18:00"
       },
       "wednesday": {
         "from": "08:00",
-        "to": "23:45"
-      },
-      "thursday": {
-        "from": null,
         "to": "18:00"
       },
-      "friday": null,
+      "thursday": {
+        "from": "08:00",
+        "to": "18:00"
+      },
+      "friday": {
+        "from": "09:00",
+        "to": "17:00"
+      },
       "saturday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       },
       "sunday": {
         "from": "08:00",
@@ -1189,8 +1192,8 @@
     "longitude": 145.1408608,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -1247,8 +1250,8 @@
     "longitude": 151.003,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "22:00"
+        "from": "07:00",
+        "to": "23:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -1361,7 +1364,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -1415,8 +1418,8 @@
     "longitude": 151.248,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "19:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -1530,8 +1533,8 @@
     "longitude": 145.227,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "23:00"
+        "from": "07:00",
+        "to": "00:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -1589,8 +1592,8 @@
     "longitude": 145.0363307,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -1757,8 +1760,8 @@
     "longitude": 145.123489,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -1815,8 +1818,8 @@
     "longitude": 145.056,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -1839,8 +1842,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -1873,8 +1876,8 @@
     "longitude": 145.119,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -1990,7 +1993,7 @@
     "longitude": 144.366,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "tuesday": {
@@ -2014,7 +2017,7 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:30",
+        "from": "10:00",
         "to": "17:00"
       }
     }
@@ -2048,8 +2051,8 @@
     "longitude": 146.7678449,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "19:30"
       },
       "tuesday": {
         "from": "07:30",
@@ -2107,7 +2110,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -2163,8 +2166,8 @@
     "longitude": 153.062,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -2188,7 +2191,7 @@
       },
       "sunday": {
         "from": "07:00",
-        "to": "21:00"
+        "to": "20:00"
       }
     }
   },
@@ -2243,7 +2246,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "17:30"
+        "to": "17:00"
       }
     }
   },
@@ -2276,8 +2279,8 @@
     "longitude": 151.952155,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -2334,7 +2337,7 @@
     "longitude": 144.965198,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "tuesday": {
@@ -2450,8 +2453,8 @@
     "longitude": 138.592,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -2508,8 +2511,8 @@
     "longitude": 147.324,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "17:30"
+        "from": "07:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -2566,8 +2569,8 @@
     "longitude": 153.073,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -2624,8 +2627,8 @@
     "longitude": 147.138132,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -2681,8 +2684,8 @@
     "longitude": 145.171906,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -2705,8 +2708,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -2739,8 +2742,8 @@
     "longitude": 145.123013,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "09:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -2876,7 +2879,7 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "17:30"
       }
     }
@@ -2910,8 +2913,8 @@
     "longitude": 153.031,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -2968,8 +2971,8 @@
     "longitude": 145.164648,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -2992,8 +2995,8 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "09:00",
+        "to": "19:00"
       }
     }
   },
@@ -3026,8 +3029,8 @@
     "longitude": 151.087433,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3084,8 +3087,8 @@
     "longitude": 153.193,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -3258,8 +3261,8 @@
     "longitude": 153.084,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3316,8 +3319,8 @@
     "longitude": 153.203,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -3374,8 +3377,8 @@
     "longitude": 115.856,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -3432,8 +3435,8 @@
     "longitude": 115.897,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -3456,8 +3459,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "18:00"
+        "from": "10:00",
+        "to": "17:30"
       }
     }
   },
@@ -3549,8 +3552,8 @@
     "longitude": 115.859,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3573,8 +3576,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "18:00"
+        "from": "10:00",
+        "to": "17:30"
       }
     }
   },
@@ -3607,8 +3610,8 @@
     "longitude": 153.031,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -3665,8 +3668,8 @@
     "longitude": 151.241,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3723,8 +3726,8 @@
     "longitude": 151.104,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3781,8 +3784,8 @@
     "longitude": 150.514,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -3897,8 +3900,8 @@
     "longitude": 152.9937435,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -3954,8 +3957,8 @@
     "longitude": 147.065801,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "16:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -4009,8 +4012,8 @@
     "longitude": 146.538,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "19:00"
+        "from": "07:00",
+        "to": "23:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -4068,8 +4071,8 @@
     "longitude": 152.351,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -4126,8 +4129,8 @@
     "longitude": 144.849,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -4478,8 +4481,8 @@
     "longitude": 153.031,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -4536,8 +4539,8 @@
     "longitude": 153.414696,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -4560,7 +4563,7 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "07:30",
+        "from": "08:00",
         "to": "18:00"
       }
     }
@@ -4595,7 +4598,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -4710,8 +4713,8 @@
     "longitude": 152.976,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -4848,8 +4851,8 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "20:00"
+        "from": "09:00",
+        "to": "19:00"
       }
     }
   },
@@ -4882,8 +4885,8 @@
     "longitude": 115.94,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -4906,8 +4909,8 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "10:00",
+        "to": "17:00"
       }
     }
   },
@@ -4941,8 +4944,8 @@
     "longitude": 115.7483202,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -5057,8 +5060,8 @@
     "longitude": 145.171,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -5116,7 +5119,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "19:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -5172,8 +5175,8 @@
     "longitude": 149.084,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "07:30",
@@ -5197,7 +5200,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "18:00"
       }
     }
   },
@@ -5230,8 +5233,8 @@
     "longitude": 146.918,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -5371,7 +5374,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "18:00"
       }
     }
   },
@@ -5425,7 +5428,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "20:00"
+        "to": "19:00"
       }
     }
   },
@@ -5458,8 +5461,8 @@
     "longitude": 151.2407846,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -5634,8 +5637,8 @@
     "longitude": 151.155138,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "20:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -5749,8 +5752,8 @@
     "longitude": 145.029,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -5921,7 +5924,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -5978,8 +5981,8 @@
     "longitude": 151.342,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -6036,8 +6039,8 @@
     "longitude": 152.979,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -6094,8 +6097,8 @@
     "longitude": 115.934,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -6119,7 +6122,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:30"
       }
     }
   },
@@ -6152,8 +6155,8 @@
     "longitude": 144.892,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -6210,8 +6213,8 @@
     "longitude": 153.2783,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -6439,8 +6442,8 @@
     "longitude": 144.957,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -6555,8 +6558,8 @@
     "longitude": 151.29,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -6784,8 +6787,8 @@
     "longitude": 151.196103,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -6842,8 +6845,8 @@
     "longitude": 145.471,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -7019,8 +7022,8 @@
     "longitude": 138.564,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -7076,8 +7079,8 @@
     "longitude": 147.562,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -7192,8 +7195,8 @@
     "longitude": 143.818,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -7250,8 +7253,8 @@
     "longitude": 116.001,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -7366,7 +7369,7 @@
     "longitude": 144.832,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "tuesday": {
@@ -7421,8 +7424,8 @@
     "longitude": 145.09,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -7534,8 +7537,8 @@
     "longitude": 145.283,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "23:00"
+        "from": "07:30",
+        "to": "00:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -7592,8 +7595,8 @@
     "longitude": 152.991,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -7708,8 +7711,8 @@
     "longitude": 153.141,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -7766,8 +7769,8 @@
     "longitude": 147.613,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -7907,7 +7910,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "18:00"
       }
     }
   },
@@ -7999,7 +8002,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "16:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -8056,8 +8059,8 @@
     "longitude": 153.536,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -8115,7 +8118,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -8230,7 +8233,7 @@
     "longitude": 144.383,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       },
       "tuesday": {
@@ -8254,7 +8257,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "17:00"
       }
     }
@@ -8288,7 +8291,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "16:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -8345,8 +8348,8 @@
     "longitude": 144.883,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "09:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -8428,7 +8431,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
@@ -8574,7 +8577,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -8630,8 +8633,8 @@
     "longitude": 138.601,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -8687,8 +8690,8 @@
     "longitude": 145.39,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "17:00"
+        "from": "09:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -8708,7 +8711,7 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "17:00"
       }
     }
@@ -8741,8 +8744,8 @@
     "longitude": 144.592,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -8796,8 +8799,8 @@
     "longitude": 150.9212362,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -8854,8 +8857,8 @@
     "longitude": 152.8374044,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -8970,8 +8973,8 @@
     "longitude": 153.177,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9085,8 +9088,8 @@
     "longitude": 153.096,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9142,8 +9145,8 @@
     "longitude": 150.52,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9200,8 +9203,8 @@
     "longitude": 115.7496595,
     "opening_hours": {
       "monday": {
-        "from": "11:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -9224,7 +9227,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "11:00",
+        "from": "09:00",
         "to": "17:00"
       }
     }
@@ -9282,8 +9285,8 @@
         "to": "21:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "22:00"
+        "from": "09:00",
+        "to": "21:00"
       }
     }
   },
@@ -9374,8 +9377,8 @@
     "longitude": 130.855,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -9489,8 +9492,8 @@
     "longitude": 145.092,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:30"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9547,8 +9550,8 @@
     "longitude": 147.305,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9605,8 +9608,8 @@
     "longitude": 147.273,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -9721,8 +9724,8 @@
     "longitude": 153.1039048,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9837,8 +9840,8 @@
     "longitude": 151.781971,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9862,7 +9865,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       }
     }
   },
@@ -9894,8 +9897,8 @@
     "longitude": 146.95,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -9952,8 +9955,8 @@
     "longitude": 145.176,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -9976,8 +9979,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "09:30",
+        "to": "17:30"
       }
     }
   },
@@ -10010,8 +10013,8 @@
     "longitude": 145.03,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -10068,8 +10071,8 @@
     "longitude": 144.36,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -10126,8 +10129,8 @@
     "longitude": 144.967,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10180,8 +10183,8 @@
     "longitude": 152.983,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -10238,8 +10241,8 @@
     "longitude": 145.3162994,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -10349,7 +10352,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10373,7 +10376,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "19:00"
       }
     }
   },
@@ -10464,8 +10467,8 @@
     "longitude": 147.278,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10522,8 +10525,8 @@
     "longitude": 115.93,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10546,7 +10549,7 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "10:00",
+        "from": "09:30",
         "to": "17:00"
       }
     }
@@ -10750,8 +10753,8 @@
     "longitude": 145.964,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10805,8 +10808,8 @@
     "longitude": 153.008,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -10920,8 +10923,8 @@
     "longitude": 146.03,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -10978,7 +10981,7 @@
     "longitude": 151.274,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "20:00"
       },
       "tuesday": {
@@ -11060,8 +11063,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -11093,7 +11096,7 @@
     "longitude": 145.402,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "18:00"
       },
       "tuesday": {
@@ -11149,8 +11152,8 @@
     "longitude": 149.244,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "19:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -11284,7 +11287,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "21:00"
+        "to": "18:00"
       }
     }
   },
@@ -11317,8 +11320,8 @@
     "longitude": 152.933,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -11431,7 +11434,10 @@
     "latitude": -27.4702,
     "longitude": 153.029,
     "opening_hours": {
-      "monday": null,
+      "monday": {
+        "from": "08:00",
+        "to": "18:00"
+      },
       "tuesday": {
         "from": "08:00",
         "to": "18:00"
@@ -11536,8 +11542,8 @@
     "longitude": 146.420204,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -11707,8 +11713,8 @@
     "longitude": 138.504,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -11765,8 +11771,8 @@
     "longitude": 147.332,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -11823,8 +11829,8 @@
     "longitude": 149.182,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "19:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -11880,7 +11886,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "20:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -11934,8 +11940,8 @@
     "longitude": 150.9301205,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -11991,8 +11997,8 @@
     "longitude": 138.548,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -12223,8 +12229,8 @@
     "longitude": 153.099,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -12281,8 +12287,8 @@
     "longitude": 147.329,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -12455,8 +12461,8 @@
     "longitude": 139.2522296,
     "opening_hours": {
       "monday": {
-        "from": "09:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -12513,8 +12519,8 @@
     "longitude": 144.895923,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -12571,8 +12577,8 @@
     "longitude": 153.415,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -12629,8 +12635,8 @@
     "longitude": 153.425,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -12687,8 +12693,8 @@
     "longitude": 144.728,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -12744,8 +12750,8 @@
     "longitude": 151.33,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -12861,8 +12867,8 @@
     "longitude": 153.116,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -12918,8 +12924,8 @@
     "longitude": 138.618,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -12976,8 +12982,8 @@
     "longitude": 145.097,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -13208,8 +13214,8 @@
     "longitude": 145.0410046,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "09:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -13265,8 +13271,8 @@
     "longitude": 145.036,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -13320,8 +13326,8 @@
     "longitude": 153.339,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:30"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -13378,8 +13384,8 @@
     "longitude": 145.065,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "09:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -13668,8 +13674,8 @@
     "longitude": 130.88,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -13693,7 +13699,7 @@
       },
       "sunday": {
         "from": "08:30",
-        "to": "20:30"
+        "to": "20:00"
       }
     }
   },
@@ -13726,8 +13732,8 @@
     "longitude": 153.036,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -13842,8 +13848,8 @@
     "longitude": 151.1952887,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -13957,8 +13963,8 @@
     "longitude": 138.52,
     "opening_hours": {
       "monday": {
-        "from": "09:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -14015,8 +14021,8 @@
     "longitude": 152.961,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14073,8 +14079,8 @@
     "longitude": 115.839,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -14131,8 +14137,8 @@
     "longitude": 145.0834778,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14189,8 +14195,8 @@
     "longitude": 151.227,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14246,8 +14252,8 @@
     "longitude": 145.124416,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14356,8 +14362,8 @@
     "longitude": 151.392755,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14469,8 +14475,8 @@
     "longitude": 147.361,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14526,8 +14532,8 @@
     "longitude": 151.213,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14581,8 +14587,8 @@
     "longitude": 151.273,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14639,7 +14645,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14697,7 +14703,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14754,8 +14760,8 @@
     "longitude": 151.747,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -14929,8 +14935,8 @@
     "longitude": 145.0478169,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -15216,8 +15222,8 @@
     "longitude": 144.9606628,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15273,8 +15279,8 @@
     "longitude": 144.353,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -15329,8 +15335,8 @@
     "longitude": 147.327,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "20:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15386,8 +15392,8 @@
     "longitude": 150.694,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15500,8 +15506,8 @@
     "longitude": 145.256,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "07:30",
+        "to": "23:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -15558,8 +15564,8 @@
     "longitude": 138.695,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -15615,8 +15621,8 @@
     "longitude": 150.697,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15731,8 +15737,8 @@
     "longitude": 145.1271942,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15790,7 +15796,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15847,8 +15853,8 @@
     "longitude": 147.134,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -15905,8 +15911,8 @@
     "longitude": 153.069,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -15929,8 +15935,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       }
     }
   },
@@ -15963,8 +15969,8 @@
     "longitude": 115.862,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -16194,7 +16200,7 @@
     "longitude": 145.004274,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "tuesday": {
@@ -16309,8 +16315,8 @@
     "longitude": 153.098,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -16334,7 +16340,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
@@ -16425,8 +16431,8 @@
     "longitude": 144.953,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -16447,7 +16453,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "18:30"
+        "to": "18:00"
       }
     }
   },
@@ -16595,7 +16601,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -16676,8 +16682,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "21:00"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -16711,7 +16717,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -16768,7 +16774,7 @@
     "longitude": 115.861,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
+        "from": "09:00",
         "to": "21:00"
       },
       "tuesday": {
@@ -16792,8 +16798,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "18:00"
+        "from": "10:00",
+        "to": "17:30"
       }
     }
   },
@@ -16850,7 +16856,7 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:00",
+        "from": "09:00",
         "to": "19:00"
       }
     }
@@ -16884,8 +16890,8 @@
     "longitude": 115.894,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -17055,8 +17061,8 @@
     "longitude": 144.949,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17110,8 +17116,8 @@
     "longitude": 151.221,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17165,8 +17171,8 @@
     "longitude": 144.996,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17222,8 +17228,8 @@
     "longitude": 153.027,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -17276,8 +17282,8 @@
     "longitude": 138.601026,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17474,8 +17480,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -17624,8 +17630,8 @@
     "longitude": 145.317,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "07:00",
+        "to": "00:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -17682,8 +17688,8 @@
     "longitude": 152.989,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17741,7 +17747,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17795,8 +17801,8 @@
     "longitude": 153.025,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -17852,8 +17858,8 @@
     "longitude": 144.6825691,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -17935,7 +17941,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "21:30"
+        "to": "21:00"
       }
     }
   },
@@ -17967,8 +17973,8 @@
     "longitude": 151.208,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -18082,8 +18088,8 @@
     "longitude": 145.017,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "09:00",
+        "to": "17:30"
       },
       "tuesday": {
         "from": "09:00",
@@ -18107,7 +18113,7 @@
       },
       "sunday": {
         "from": "10:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
@@ -18140,8 +18146,8 @@
     "longitude": 138.478,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -18199,8 +18205,8 @@
     "longitude": 138.483,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -18256,8 +18262,8 @@
     "longitude": 151.2443527,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18315,8 +18321,8 @@
     "longitude": 145.024412,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18373,8 +18379,8 @@
     "longitude": 147.35827,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18431,8 +18437,8 @@
     "longitude": 145.043,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18488,8 +18494,8 @@
     "longitude": 145.482,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -18622,7 +18628,7 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       }
     }
@@ -18656,8 +18662,8 @@
     "longitude": 147.138201,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18714,8 +18720,8 @@
     "longitude": 153.251,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18885,8 +18891,8 @@
     "longitude": 152.91,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -18909,8 +18915,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:00",
+        "to": "17:30"
       }
     }
   },
@@ -18944,7 +18950,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:30",
-        "to": "17:00"
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -18999,8 +19005,8 @@
     "longitude": 153.024,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -19057,8 +19063,8 @@
     "longitude": 114.609,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -19172,8 +19178,8 @@
     "longitude": 138.692,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -19193,7 +19199,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "09:00",
+        "from": "11:00",
         "to": "17:00"
       }
     }
@@ -19229,7 +19235,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -19287,8 +19293,8 @@
     "longitude": 153.03,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -19345,8 +19351,8 @@
     "longitude": 153.024,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -19485,8 +19491,8 @@
         "to": "21:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "21:30"
+        "from": "09:00",
+        "to": "21:00"
       }
     }
   },
@@ -19519,7 +19525,7 @@
     "longitude": 150.924,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "18:00"
       },
       "tuesday": {
@@ -19544,7 +19550,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:30"
       }
     }
   },
@@ -19632,8 +19638,8 @@
     "longitude": 145.0920528,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -19688,7 +19694,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:30",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -19747,7 +19753,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -19802,7 +19808,10 @@
     "latitude": -34.761,
     "longitude": 138.647,
     "opening_hours": {
-      "monday": null,
+      "monday": {
+        "from": "08:30",
+        "to": "19:00"
+      },
       "tuesday": {
         "from": "08:30",
         "to": "19:00"
@@ -19855,7 +19864,7 @@
     "longitude": 151.00327,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "07:00",
         "to": "19:00"
       },
       "tuesday": {
@@ -19879,7 +19888,7 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       }
     }
@@ -19914,8 +19923,8 @@
     "longitude": 144.9593228,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20087,8 +20096,8 @@
     "longitude": 145.148676,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20142,8 +20151,8 @@
     "longitude": 138.701,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -20200,8 +20209,8 @@
     "longitude": 151.209,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20224,7 +20233,7 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "09:30",
+        "from": "10:30",
         "to": "19:00"
       }
     }
@@ -20257,8 +20266,8 @@
     "longitude": 115.76,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -20315,8 +20324,8 @@
     "longitude": 147.124,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "09:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -20375,7 +20384,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20398,8 +20407,8 @@
         "to": "21:00"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "19:00"
+        "from": "09:00",
+        "to": "21:00"
       }
     }
   },
@@ -20432,8 +20441,8 @@
     "longitude": 151.672,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20456,8 +20465,8 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "09:00",
+        "to": "17:00"
       }
     }
   },
@@ -20491,7 +20500,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20548,7 +20557,7 @@
     "longitude": 151.0582841,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "22:00"
       },
       "tuesday": {
@@ -20606,8 +20615,8 @@
     "longitude": 143.841,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -20664,8 +20673,8 @@
     "longitude": 144.984031,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20721,8 +20730,8 @@
     "longitude": 152.897,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20779,8 +20788,8 @@
     "longitude": 147.293,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:30"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -20896,8 +20905,8 @@
     "longitude": 145.0116083,
     "opening_hours": {
       "monday": {
-        "from": "09:30",
-        "to": "17:30"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -20920,8 +20929,8 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "17:30"
+        "from": "09:00",
+        "to": "18:00"
       }
     }
   },
@@ -21013,7 +21022,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21070,8 +21079,8 @@
     "longitude": 138.598,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21128,8 +21137,8 @@
     "longitude": 115.859862,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -21185,8 +21194,8 @@
     "longitude": 115.797,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21209,8 +21218,8 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "09:30",
-        "to": "17:30"
+        "from": "10:00",
+        "to": "17:00"
       }
     }
   },
@@ -21243,8 +21252,8 @@
     "longitude": 153.0241374,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -21301,7 +21310,7 @@
     "longitude": 115.92,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "tuesday": {
@@ -21359,8 +21368,8 @@
     "longitude": 115.807,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21418,7 +21427,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21475,7 +21484,7 @@
     "longitude": 144.356,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       },
       "tuesday": {
@@ -21499,7 +21508,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "17:00"
       }
     }
@@ -21646,7 +21655,7 @@
     "longitude": 151.208,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "19:30"
       },
       "tuesday": {
@@ -21670,8 +21679,8 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "20:00"
+        "from": "09:30",
+        "to": "19:00"
       }
     }
   },
@@ -21704,7 +21713,7 @@
     "longitude": 144.7407745,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "21:00"
       },
       "tuesday": {
@@ -21762,8 +21771,8 @@
     "longitude": 152.9059281,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -21820,7 +21829,7 @@
     "longitude": 144.347,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "20:00"
       },
       "tuesday": {
@@ -21844,7 +21853,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "09:30",
+        "from": "10:00",
         "to": "17:00"
       }
     }
@@ -21879,8 +21888,8 @@
     "longitude": 149.134365,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -21994,8 +22003,8 @@
     "longitude": 153.016864,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22052,8 +22061,8 @@
     "longitude": 153.0255657,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22110,8 +22119,8 @@
     "longitude": 131.0408139,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -22169,8 +22178,8 @@
     "longitude": 151.23,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -22285,8 +22294,8 @@
     "longitude": 142.484,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22343,8 +22352,8 @@
     "longitude": 115.862,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -22367,8 +22376,8 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "11:00",
+        "to": "17:00"
       }
     }
   },
@@ -22401,8 +22410,8 @@
     "longitude": 153.025859,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22518,8 +22527,8 @@
     "longitude": 115.764,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22576,8 +22585,8 @@
     "longitude": 146.8883687,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -22634,8 +22643,8 @@
     "longitude": 146.882325,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -22691,8 +22700,8 @@
     "longitude": 146.862,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "15:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -22807,8 +22816,8 @@
     "longitude": 153.0123861,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -22977,8 +22986,8 @@
     "longitude": 116.008,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "07:30",
@@ -23035,8 +23044,8 @@
     "longitude": 145.291929,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -23093,8 +23102,8 @@
     "longitude": 145.214,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "08:30",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -23151,8 +23160,8 @@
     "longitude": 151.207,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "19:30"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -23176,7 +23185,7 @@
       },
       "sunday": {
         "from": "09:30",
-        "to": "20:30"
+        "to": "19:30"
       }
     }
   },
@@ -23209,8 +23218,8 @@
     "longitude": 144.956,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "07:30",
@@ -23267,8 +23276,8 @@
     "longitude": 130.838,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -23383,8 +23392,8 @@
     "longitude": 130.969,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -23441,8 +23450,8 @@
     "longitude": 150.798,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -23556,8 +23565,8 @@
     "longitude": 151.206929,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:30"
+        "from": "07:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -23788,8 +23797,8 @@
     "longitude": 144.886,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -23846,8 +23855,8 @@
     "longitude": 145.111,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -23901,8 +23910,8 @@
     "longitude": 150.775,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -23959,8 +23968,8 @@
     "longitude": 153.292773,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:30"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -24042,7 +24051,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "17:30"
       }
     }
   },
@@ -24075,8 +24084,8 @@
     "longitude": 138.687,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -24156,7 +24165,7 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "10:00",
         "to": "19:00"
       }
     }
@@ -24245,8 +24254,8 @@
     "longitude": 116.01,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -24269,7 +24278,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "09:00",
+        "from": "11:00",
         "to": "17:00"
       }
     }
@@ -24305,7 +24314,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -24329,7 +24338,7 @@
       },
       "sunday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       }
     }
   },
@@ -24362,8 +24371,8 @@
     "longitude": 138.603,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -24441,7 +24450,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "21:00"
+        "to": "19:00"
       }
     }
   },
@@ -24474,8 +24483,8 @@
     "longitude": 151.245,
     "opening_hours": {
       "monday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -24587,7 +24596,7 @@
     "longitude": 144.975,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "18:00"
       },
       "tuesday": {
@@ -24700,8 +24709,8 @@
     "longitude": 153.191,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -24814,8 +24823,8 @@
     "longitude": 115.893,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -24873,8 +24882,8 @@
     "longitude": 116.016,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -24986,8 +24995,8 @@
     "longitude": 153.249,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -25044,8 +25053,8 @@
     "longitude": 130.896,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -25102,8 +25111,8 @@
     "longitude": 115.829,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:30"
+        "from": "08:30",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -25126,7 +25135,7 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "10:00",
+        "from": "11:00",
         "to": "17:00"
       }
     }
@@ -25277,7 +25286,7 @@
     "longitude": 145.163171,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
+        "from": "09:00",
         "to": "17:00"
       },
       "tuesday": {
@@ -25332,8 +25341,8 @@
     "longitude": 147.369,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -25447,8 +25456,8 @@
     "longitude": 138.605,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -25563,8 +25572,8 @@
     "longitude": 144.957,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -25621,7 +25630,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -25645,7 +25654,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "21:00"
+        "to": "22:00"
       }
     }
   },
@@ -25678,8 +25687,8 @@
     "longitude": 151.052,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -25736,8 +25745,8 @@
     "longitude": 145.0244436,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -25852,8 +25861,8 @@
     "longitude": 145.0951495,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -25910,8 +25919,8 @@
     "longitude": 151.0106824,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "21:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26026,8 +26035,8 @@
     "longitude": 115.745,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26109,8 +26118,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "10:00",
+        "to": "18:00"
       }
     }
   },
@@ -26168,8 +26177,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "10:00",
+        "to": "17:00"
       }
     }
   },
@@ -26202,8 +26211,8 @@
     "longitude": 151.201,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "07:30",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -26260,8 +26269,8 @@
     "longitude": 115.77,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -26285,7 +26294,7 @@
       },
       "sunday": {
         "from": "10:00",
-        "to": "17:00"
+        "to": "18:00"
       }
     }
   },
@@ -26318,8 +26327,8 @@
     "longitude": 115.8,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26376,7 +26385,7 @@
     "longitude": 147.371205,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "tuesday": {
@@ -26492,8 +26501,8 @@
     "longitude": 150.9766815,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -26550,8 +26559,8 @@
     "longitude": 115.6927792,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26629,7 +26638,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
@@ -26662,8 +26671,8 @@
     "longitude": 116.011,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26720,8 +26729,8 @@
     "longitude": 115.824,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "08:00",
@@ -26777,8 +26786,8 @@
     "longitude": 144.830633,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -26836,8 +26845,8 @@
     "longitude": 151.237822,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -26891,8 +26900,8 @@
     "longitude": 144.994699,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -26950,7 +26959,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -27004,8 +27013,8 @@
     "longitude": 144.932,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "20:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -27062,8 +27071,8 @@
     "longitude": 150.8434325,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -27120,7 +27129,7 @@
     "longitude": 147.316,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "20:00"
       },
       "tuesday": {
@@ -27236,8 +27245,8 @@
     "longitude": 153.373149,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -27293,8 +27302,8 @@
     "longitude": 153.2503171,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "15:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -27406,8 +27415,8 @@
     "longitude": 115.803,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -27521,8 +27530,8 @@
     "longitude": 144.571,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -27635,8 +27644,8 @@
     "longitude": 153.089412,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -27717,7 +27726,7 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "18:00"
       }
     }
@@ -27808,8 +27817,8 @@
     "longitude": 142.139,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "09:00",
+        "to": "17:30"
       },
       "tuesday": {
         "from": "09:00",
@@ -27924,8 +27933,8 @@
     "longitude": 153.038,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28124,8 +28133,8 @@
         "to": "17:30"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "09:30",
+        "to": "17:30"
       }
     }
   },
@@ -28216,8 +28225,8 @@
     "longitude": 153.1213429,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28274,8 +28283,8 @@
     "longitude": 115.81621,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28332,8 +28341,8 @@
     "longitude": 153.1890639,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28390,8 +28399,8 @@
     "longitude": 115.95911,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28447,7 +28456,10 @@
     "latitude": -34.0842234,
     "longitude": 150.8285015,
     "opening_hours": {
-      "monday": null,
+      "monday": {
+        "from": "08:00",
+        "to": "19:00"
+      },
       "tuesday": {
         "from": "08:00",
         "to": "19:00"
@@ -28612,8 +28624,8 @@
     "longitude": 150.8959089,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28786,8 +28798,8 @@
     "longitude": 144.9434176,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -28841,8 +28853,8 @@
     "longitude": 151.2073252,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "07:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -28865,8 +28877,8 @@
         "to": "21:00"
       },
       "sunday": {
-        "from": "08:00",
-        "to": "22:00"
+        "from": "09:00",
+        "to": "21:00"
       }
     }
   },
@@ -28924,8 +28936,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "10:00",
+        "to": "18:00"
       }
     }
   },
@@ -28958,8 +28970,8 @@
     "longitude": 152.974552,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -29075,8 +29087,8 @@
     "longitude": 144.939127340395,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "20:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -29191,8 +29203,8 @@
     "longitude": 153.2970958,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -29304,8 +29316,8 @@
     "longitude": 151.2390469,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -29446,7 +29458,7 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "18:00"
       }
     }
@@ -29480,8 +29492,8 @@
     "longitude": 144.5667,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -29562,8 +29574,8 @@
         "to": "17:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "19:30"
+        "from": "09:00",
+        "to": "17:00"
       }
     }
   },
@@ -29596,8 +29608,8 @@
     "longitude": 145.1679082,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "18:00"
+        "from": "09:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -29620,8 +29632,8 @@
         "to": "19:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "09:30",
+        "to": "18:00"
       }
     }
   },
@@ -29652,8 +29664,8 @@
     "longitude": 138.523022,
     "opening_hours": {
       "monday": {
-        "from": "10:30",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -29710,8 +29722,8 @@
     "longitude": 130.9830292,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:30",
@@ -29768,8 +29780,8 @@
     "longitude": 152.9098091,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -29825,8 +29837,8 @@
     "longitude": 145.3001416,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -29939,8 +29951,8 @@
     "longitude": 151.0803302,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -30055,8 +30067,8 @@
     "longitude": 145.0137623,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -30110,8 +30122,8 @@
     "longitude": 144.8828452,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -30169,7 +30181,7 @@
     "opening_hours": {
       "monday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "tuesday": {
         "from": "09:00",
@@ -30341,8 +30353,8 @@
     "longitude": 153.1584865,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -30510,8 +30522,8 @@
     "longitude": 115.9143755,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -30568,8 +30580,8 @@
     "longitude": 115.7185726,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -30589,7 +30601,7 @@
       },
       "saturday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "18:00"
       },
       "sunday": {
         "from": "08:00",
@@ -30649,8 +30661,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "08:30",
-        "to": "19:00"
+        "from": "09:00",
+        "to": "17:00"
       }
     }
   },
@@ -30683,8 +30695,8 @@
     "longitude": 115.854971,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -30740,8 +30752,8 @@
     "longitude": 145.283161,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -30798,8 +30810,8 @@
     "longitude": 144.7207224,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -30968,8 +30980,8 @@
     "longitude": 115.8296111,
     "opening_hours": {
       "monday": {
-        "from": "11:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31083,8 +31095,8 @@
     "longitude": 152.9739215,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -31141,8 +31153,8 @@
     "longitude": 115.740889,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31199,8 +31211,8 @@
     "longitude": 138.490842,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -31253,7 +31265,7 @@
     "longitude": 145.2790204,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "18:00"
       },
       "tuesday": {
@@ -31310,8 +31322,8 @@
     "longitude": 143.814944,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31367,7 +31379,7 @@
     "longitude": 144.7435,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
+        "from": "07:00",
         "to": "22:00"
       },
       "tuesday": {
@@ -31392,7 +31404,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "19:00"
       }
     }
   },
@@ -31424,8 +31436,8 @@
     "longitude": 144.704486,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "21:00"
+        "from": "08:00",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31481,8 +31493,8 @@
     "longitude": 145.641361,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -31650,8 +31662,8 @@
     "longitude": 146.769963,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31709,8 +31721,8 @@
     "longitude": 145.361465,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -31765,8 +31777,8 @@
     "longitude": 153.314094,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "16:00"
+        "from": "08:00",
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31822,8 +31834,8 @@
     "longitude": 152.320465,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -31879,8 +31891,8 @@
     "longitude": 153.013135,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "07:30",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "07:30",
@@ -31991,8 +32003,8 @@
     "longitude": 153.470217,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -32049,8 +32061,8 @@
     "longitude": 144.325624,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "22:00"
       },
       "tuesday": {
         "from": "08:30",
@@ -32074,7 +32086,7 @@
       },
       "sunday": {
         "from": "08:30",
-        "to": "19:00"
+        "to": "22:00"
       }
     }
   },
@@ -32107,8 +32119,8 @@
     "longitude": 150.988376,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "22:00"
+        "from": "07:00",
+        "to": "23:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -32280,8 +32292,8 @@
     "longitude": 153.101779,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "07:00",
+        "to": "19:00"
       },
       "tuesday": {
         "from": "07:00",
@@ -32394,7 +32406,7 @@
     "longitude": 147.290392,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "20:00"
       },
       "tuesday": {
@@ -32450,8 +32462,8 @@
     "longitude": 145.137324,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -32506,8 +32518,8 @@
     "longitude": 152.939608,
     "opening_hours": {
       "monday": {
-        "from": "09:00",
-        "to": "18:00"
+        "from": "08:00",
+        "to": "20:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -32531,7 +32543,7 @@
       },
       "sunday": {
         "from": "09:00",
-        "to": "18:00"
+        "to": "17:00"
       }
     }
   },
@@ -32563,7 +32575,7 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "tuesday": {
         "from": "08:00",
@@ -32586,8 +32598,8 @@
         "to": "18:00"
       },
       "sunday": {
-        "from": "09:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       }
     }
   },
@@ -32705,7 +32717,8 @@
     "type": "store",
     "capabilities": [
       "click-and-collect",
-      "cw-au"
+      "cw-au",
+      "fast-delivery"
     ],
     "address": {
       "building": null,
@@ -32724,8 +32737,8 @@
     "longitude": 115.898429,
     "opening_hours": {
       "monday": {
-        "from": "10:00",
-        "to": "17:00"
+        "from": "08:30",
+        "to": "18:30"
       },
       "tuesday": {
         "from": "08:30",
