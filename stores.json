@@ -1133,11 +1133,11 @@
     "opening_hours": {
       "monday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       },
       "tuesday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       },
       "wednesday": {
         "from": "08:00",
@@ -1145,11 +1145,11 @@
       },
       "thursday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "21:00"
       },
       "friday": {
         "from": "09:00",
-        "to": "17:00"
+        "to": "21:00"
       },
       "saturday": {
         "from": "08:00",
@@ -1288,7 +1288,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -1343,7 +1342,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -1571,7 +1569,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store",
       "ub-au"
     ],
@@ -1627,7 +1624,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -2001,7 +1997,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -2204,7 +2200,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -2345,7 +2340,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "thursday": {
@@ -2692,7 +2687,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -2722,7 +2717,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -3443,8 +3437,8 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "21:30"
+        "from": "08:30",
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -3560,7 +3554,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -3937,7 +3931,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -4079,7 +4072,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "07:30",
+        "from": "07:00",
         "to": "21:00"
       },
       "thursday": {
@@ -4810,7 +4803,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -5386,8 +5378,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -5645,7 +5636,7 @@
         "to": "22:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "22:00"
       },
       "thursday": {
@@ -5732,8 +5723,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -6105,7 +6095,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -6251,7 +6241,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -6596,7 +6585,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -7261,7 +7249,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -7349,7 +7337,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -7377,7 +7364,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "09:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -7404,7 +7391,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -8241,7 +8227,7 @@
         "to": "19:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       },
       "thursday": {
@@ -8443,8 +8429,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -8670,8 +8655,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -8698,7 +8682,7 @@
         "to": "19:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "19:00"
       },
       "thursday": {
@@ -8724,7 +8708,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -9097,7 +9080,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:00",
@@ -9211,8 +9194,8 @@
         "to": "19:00"
       },
       "wednesday": {
-        "from": "08:30",
-        "to": "18:30"
+        "from": "08:00",
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:30",
@@ -9500,8 +9483,8 @@
         "to": "18:00"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "18:30"
+        "from": "08:30",
+        "to": "18:00"
       },
       "thursday": {
         "from": "08:00",
@@ -10109,7 +10092,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10221,7 +10203,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10276,7 +10257,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10360,7 +10340,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:00",
@@ -10621,7 +10601,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10676,7 +10655,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10733,7 +10711,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -10761,7 +10738,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -11047,8 +11024,8 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "07:30",
-        "to": "22:30"
+        "from": "08:00",
+        "to": "21:00"
       },
       "thursday": {
         "from": "07:30",
@@ -11076,8 +11053,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -11104,7 +11080,7 @@
         "to": "18:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "09:00",
         "to": "18:00"
       },
       "thursday": {
@@ -11132,7 +11108,6 @@
       "cw-au",
       "doordash-marketplace",
       "fallback-omni-store",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -11187,7 +11162,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -11638,7 +11612,6 @@
       "cw-au",
       "doordash-marketplace",
       "fallback-omni-store",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -11809,7 +11782,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -11865,7 +11837,6 @@
       "cw-au",
       "doordash-marketplace",
       "fallback-omni-store",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -13251,8 +13222,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -14232,8 +14202,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -14287,7 +14256,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -14512,8 +14480,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -14567,7 +14534,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -14915,7 +14881,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -15259,8 +15224,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -15401,7 +15365,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "18:00"
       },
       "thursday": {
         "from": "09:00",
@@ -15430,7 +15394,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -15573,7 +15536,7 @@
       },
       "wednesday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "20:00"
       },
       "thursday": {
         "from": "10:00",
@@ -15630,7 +15593,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "20:00"
       },
       "thursday": {
         "from": "08:00",
@@ -15977,7 +15940,7 @@
         "to": "20:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "07:00",
         "to": "20:00"
       },
       "thursday": {
@@ -16208,7 +16171,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "thursday": {
@@ -16411,7 +16374,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -16440,7 +16402,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "18:30"
+        "to": "18:00"
       },
       "thursday": {
         "from": "08:00",
@@ -16898,7 +16860,7 @@
         "to": "20:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "20:00"
       },
       "thursday": {
@@ -16927,8 +16889,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -17041,7 +17002,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -17096,7 +17056,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -17726,7 +17685,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -18532,7 +18490,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -18587,7 +18544,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -18700,7 +18656,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -18929,7 +18884,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -19158,8 +19112,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -19563,7 +19516,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -19618,7 +19570,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -19702,7 +19653,7 @@
       },
       "wednesday": {
         "from": "08:30",
-        "to": "17:00"
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:30",
@@ -19789,8 +19740,7 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "doordash-marketplace",
-      "fast-delivery"
+      "doordash-marketplace"
     ],
     "address": {
       "building": null,
@@ -20076,7 +20026,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -20218,7 +20167,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "20:30"
+        "to": "20:00"
       },
       "thursday": {
         "from": "08:00",
@@ -20392,7 +20341,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "20:00"
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -20913,7 +20862,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "21:00"
       },
       "thursday": {
@@ -21146,7 +21095,7 @@
       },
       "wednesday": {
         "from": "07:00",
-        "to": "19:00"
+        "to": "20:00"
       },
       "thursday": {
         "from": "07:00",
@@ -21202,7 +21151,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -21318,7 +21267,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "21:00"
       },
       "thursday": {
@@ -21492,7 +21441,7 @@
         "to": "19:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "19:00"
       },
       "thursday": {
@@ -21581,7 +21530,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -21721,7 +21669,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:30",
+        "from": "08:00",
         "to": "21:00"
       },
       "thursday": {
@@ -21837,7 +21785,7 @@
         "to": "20:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "08:30",
         "to": "20:00"
       },
       "thursday": {
@@ -21896,7 +21844,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "09:00",
+        "from": "08:00",
         "to": "21:00"
       },
       "thursday": {
@@ -22360,8 +22308,8 @@
         "to": "18:30"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "19:00"
+        "from": "08:30",
+        "to": "18:30"
       },
       "thursday": {
         "from": "08:00",
@@ -22854,7 +22802,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -22994,7 +22941,7 @@
         "to": "20:30"
       },
       "wednesday": {
-        "from": "07:30",
+        "from": "07:00",
         "to": "20:30"
       },
       "thursday": {
@@ -23835,7 +23782,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24179,7 +24125,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24322,7 +24267,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "19:00"
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -24351,7 +24296,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24463,7 +24407,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24576,7 +24519,6 @@
       "cw-au",
       "doordash-marketplace",
       "fallback-omni-store",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24689,7 +24631,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -24920,7 +24861,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -25120,7 +25060,7 @@
       },
       "wednesday": {
         "from": "08:30",
-        "to": "19:00"
+        "to": "18:30"
       },
       "thursday": {
         "from": "08:30",
@@ -25266,7 +25206,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -25295,7 +25234,7 @@
       },
       "wednesday": {
         "from": "09:00",
-        "to": "20:00"
+        "to": "17:00"
       },
       "thursday": {
         "from": "09:00",
@@ -25580,7 +25519,7 @@
         "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "07:30",
         "to": "21:00"
       },
       "thursday": {
@@ -26162,7 +26101,7 @@
       },
       "wednesday": {
         "from": "09:00",
-        "to": "19:00"
+        "to": "18:00"
       },
       "thursday": {
         "from": "09:00",
@@ -26596,7 +26535,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -26737,8 +26675,8 @@
         "to": "20:30"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "20:00"
+        "from": "07:30",
+        "to": "20:30"
       },
       "thursday": {
         "from": "08:00",
@@ -26824,7 +26762,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store",
       "ub-au"
     ],
@@ -26938,7 +26875,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -27340,7 +27276,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -27568,7 +27503,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -28437,7 +28371,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -28550,7 +28483,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -28778,7 +28710,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -29241,7 +29172,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -29817,7 +29747,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -30047,7 +29976,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -30447,7 +30375,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -30580,16 +30507,16 @@
     "longitude": 115.7185726,
     "opening_hours": {
       "monday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "tuesday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "wednesday": {
-        "from": "08:00",
-        "to": "18:00"
+        "from": "07:00",
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -30601,11 +30528,11 @@
       },
       "saturday": {
         "from": "08:00",
-        "to": "17:00"
+        "to": "18:00"
       },
       "sunday": {
-        "from": "11:00",
-        "to": "17:00"
+        "from": "08:00",
+        "to": "18:00"
       }
     }
   },
@@ -31190,7 +31117,6 @@
     "capabilities": [
       "click-and-collect",
       "cw-au",
-      "fast-delivery",
       "omni-store",
       "ub-au"
     ],
@@ -31220,7 +31146,7 @@
       },
       "wednesday": {
         "from": "08:30",
-        "to": "19:00"
+        "to": "18:00"
       },
       "thursday": {
         "from": "08:30",
@@ -31387,7 +31313,7 @@
         "to": "22:00"
       },
       "wednesday": {
-        "from": "08:00",
+        "from": "07:00",
         "to": "22:00"
       },
       "thursday": {
@@ -31445,7 +31371,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "21:00"
+        "to": "22:00"
       },
       "thursday": {
         "from": "08:00",
@@ -31588,7 +31514,6 @@
       "click-and-collect",
       "cw-au",
       "fallback-omni-store",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -31929,7 +31854,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -32070,7 +31994,7 @@
       },
       "wednesday": {
         "from": "08:30",
-        "to": "21:00"
+        "to": "22:00"
       },
       "thursday": {
         "from": "08:30",
@@ -32215,7 +32139,6 @@
       "click-and-collect",
       "cw-au",
       "doordash-marketplace",
-      "fast-delivery",
       "omni-store"
     ],
     "address": {
@@ -32358,7 +32281,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "18:00"
+        "to": "19:00"
       },
       "thursday": {
         "from": "08:00",
@@ -32583,7 +32506,7 @@
       },
       "wednesday": {
         "from": "08:00",
-        "to": "18:30"
+        "to": "21:00"
       },
       "thursday": {
         "from": "08:00",
@@ -32664,8 +32587,7 @@
     "type": "store",
     "capabilities": [
       "click-and-collect",
-      "cw-au",
-      "fast-delivery"
+      "cw-au"
     ],
     "address": {
       "building": null,
